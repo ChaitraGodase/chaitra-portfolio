@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/chaitra-portfolio/static/css/main.91eaea9e.css",
+    "main.js": "/chaitra-portfolio/static/js/main.32e23ca5.js",
+    "index.html": "/chaitra-portfolio/index.html",
+    "main.91eaea9e.css.map": "/chaitra-portfolio/static/css/main.91eaea9e.css.map",
+    "main.32e23ca5.js.map": "/chaitra-portfolio/static/js/main.32e23ca5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.91eaea9e.css",
+    "static/js/main.32e23ca5.js"
+  ]
+}
