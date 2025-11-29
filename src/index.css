@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-dark text-light font-sans;
+}
+
+html {
+  scroll-behavior: smooth;
+}
